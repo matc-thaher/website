@@ -11,40 +11,33 @@ render_with_liquid: true
 
 Invited talks, conference presentations, seminars, and posters. Items are grouped by year. Manual entries are the source of truth; automated imports (when enabled) will only add missing items.
 
-{% assign talks = site.data.talks.items | sort: "date" | reverse %}
-{% if talks and talks.size > 0 %}
-{% assign last_year = "" %}
-{% for t in talks %}
+{% assign all_talks = site.data.talks.items %}
+{% if all_talks and all_talks.size > 0 %}
+{% for yr in (2015..2035) reversed %}
+{% assign ys = yr | append: "" %}
+{% assign group = all_talks | where_exp: "t", "t.date contains ys" | sort: "date" | reverse %}
+{% if group.size > 0 %}
 
-  {%- comment -%}
-  Compute a year string:
-  1) Prefer t.year if you set it in your data
-  2) Else use t.date and force it to a 4-char year by slicing
-  {%- endcomment -%}
-  {% assign y = t.year | default: t.date | date: "%Y" %}
-  {% assign y = y | slice: 0, 4 %}
-
-  {% if y != last_year and y.size == 4 %}
-  ## {{ y }}
+  ## {{ ys }}
   {: .talk-year }
-  {% assign last_year = y %}
-  {% endif %}
-  
-  **{{ t.title }}**  
-  {%- if t.type -%}_{{ t.type }}_ · {%- endif -%}
-  {%- if t.event -%}{{ t.event }}{%- endif -%}
-  {%- if t.location -%} · {{ t.location }}{%- endif -%}
-  {%- if t.date -%} · {{ t.date | date: "%Y" }}{%- endif -%}  
-  {%- if t.coauthors -%}_With {{ t.coauthors }}_{%- endif -%}
+
+  {% for t in group %}
+  **{{ t.title }}**<br>
+  {% if t.type %}_{{ t.type }}_{% endif %}{% if t.event %} · {{ t.event }}{% endif %}{% if t.location %} · {{ t.location }}{% endif %} · {{ ys }}<br>
+  {% if t.coauthors %}_With {{ t.coauthors }}_<br>{% endif %}
+  {% if t.url %}[Event]({{ t.url }}){% endif %}{% if t.slides %} · [Slides]({{ t.slides }}){% endif %}{% if t.poster %} · [Poster]({{ t.poster }}){% endif %}{% if t.video %} · [Video]({{ t.video }}){% endif %}
+
+---
+{% endfor %}
+{% endif %}
+{% endfor %}
+{% else %}
+No talks listed yet.
+{% endif %}
 
   {%- if t.url or t.slides or t.poster or t.video -%}
   [Event]({{ t.url }}){%- if t.slides %} · [Slides]({{ t.slides }}){%- endif -%}{%- if t.poster %} · [Poster]({{ t.poster }}){%- endif -%}{%- if t.video %} · [Video]({{ t.video }}){%-    endif -%}
   {%- endif %}
 
-  ---
-{% endfor %}
-{% else %}
-No talks listed yet.
-{% endif %}
 
 > _{{ page.header_phrase }}_
