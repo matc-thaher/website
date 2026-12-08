@@ -27,6 +27,13 @@ jobs:
           pip install "bibtexparser==1.4.1" "scholarly==1.7.11"
           pip list | grep -i -E "bibtexparser|scholarly"
 
+      - name: Diagnose bibtexparser
+        run: |
+          pip install --force-reinstall "bibtexparser==1.4.1" "scholarly==1.7.11"
+          python -c "import bibtexparser, sys; print(bibtexparser.__version__, bibtexparser.__file__)"
+          pip show bibtexparser scholarly
+          find . -iname "bibtexparser*" -not -path "./.git/*"
+
       - name: Fetch Google Scholar publications
         env:
           SCHOLAR_USER_ID: ${{ secrets.SCHOLAR_USER_ID }}
