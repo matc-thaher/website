@@ -24,7 +24,9 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           #pip install scholarly==1.7.11
-          pip install "bibtexparser<2" scholarly
+          pip uninstall -y bibtexparser
+          pip install --force-reinstall "bibtexparser>=1.4,<2" scholarly
+          pip list | grep -i -E "bibtexparser|scholarly"
 
       - name: Fetch Google Scholar publications
         env:
