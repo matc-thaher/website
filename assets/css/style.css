@@ -48,6 +48,13 @@ body {
     border-radius: var(--radius);
 }
 
+main {
+    width: 92%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px 0;
+}
+
 /* Optional: keep long paragraphs readable if you wrap them in .prose */
 .prose { max-width: var(--maxw); }
 
