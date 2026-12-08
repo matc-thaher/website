@@ -113,17 +113,17 @@ show_header_phrase: false
 
   
   <div class="content">
-    <h2>Galaxy Formation and Evolution</h2>
+    <h2>Halo Formation and Evolution</h2>
 
     <p>
-  Galaxy formation began as tiny quantum density fluctuations in the early universe grew under
+  Halo formation began as tiny quantum density fluctuations in the early universe grew under
   gravity into dark matter halos, which then provided potential wells for baryonic gas to
   collapse, cool, and form stars
   <a href="https://doi.org/10.1093/mnras/183.3.341" target="_blank" rel="noopener">
   (White &amp; Rees, 1978)</a>. This hierarchical assembly process, in which smaller structures
   merge over billions of years to produce larger ones, accounts for the broad diversity of
   galaxy morphologies observed today. Yet important questions about the initial conditions and
-  the feedback processes that shape a galaxy's final structure remain open
+  the feedback processes that shape a Halo's final structure remain open
   <a href="https://doi.org/10.1146/annurev-astro-082812-140951" target="_blank" rel="noopener">
   (Somerville &amp; Davé, 2015)</a>.
 </p>
@@ -144,7 +144,7 @@ show_header_phrase: false
   MUSIC and axionCAMB, and dark matter halos are identified and characterised with the
   phase-space halo finder Rockstar. By comparing FDM and N-body (CDM-like) runs at matched
   resolution in this dwarf-galaxy regime, I aim to quantify the degree to which quantum
-  pressure and soliton cores relieve the small-scale tensions that &Lambda;CDM cannot resolve.
+  pressure and soliton cores relieve the small-scale tensions that &Lambda;CDM struggle to resolve.
 </p>
   </div>
 
