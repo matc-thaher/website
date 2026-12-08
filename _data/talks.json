@@ -1,25 +1,12 @@
 {
-  "updated": "2026-12-07T18:54:31.729862Z",
+  "updated": "2026-12-08T14:35:45.440928Z",
   "items": [
-    {
-      "title": "Halo Formation and an Extended Core-Halo Mass Relation in Fuzzy Dark Matter Haloes",
-      "type": "Talk",
-      "event": "Astronomical Society of New York (ASNY) Fall Meeting, Union College",
-      "location": "Troy, NY, USA",
-      "date": "November, 2026",
-      "url": null,
-      "slides": null,
-      "poster": null,
-      "video": null,
-      "coauthors": "Hsi-Yu Schive, Victor Robles",
-      "notes": null
-    },
     {
       "title": "Application of Adaptive Spline Regression and Wavelet-based Method on Glitches in Gravitational Wave Data",
       "type": "Talk",
       "event": "APS Joint Fall Meeting (Texas Sections), Rice University",
       "location": "Houston, TX, USA",
-      "date": "October, 2022",
+      "date": "2022-10-xx",
       "url": "https://meetings.aps.org/Meeting/TSF22/Session/F05.5",
       "slides": null,
       "poster": null,
@@ -32,7 +19,7 @@
       "type": "Poster",
       "event": "TACCSTER 2021, University of Texas at Austin",
       "location": "Austin, TX, USA",
-      "date": "September, 2021",
+      "date": "2021-09-xx",
       "url": "https://hdl.handle.net/2152/89587",
       "poster": "https://hdl.handle.net/2152/89587",
       "slides": null,
