@@ -1,4 +1,15 @@
 items:
+ - title: "Halo Formation and an Extended Core-Halo Mass Relation in Fuzzy Dark Matter Haloes"
+    type: "Talk"
+    event: "Astronomical Society of New York (ASNY) Fall Meeting, Union College"
+    location: "Troy, NY, USA"
+    date: "2026-11-xx"
+    url:
+    slides:
+    poster:
+    video:
+    coauthors: "Hsi-Yu Schive, Victor Robles"
+    notes:
   - title: "Application of Adaptive Spline Regression and Wavelet-based Method on Glitches in Gravitational Wave Data"
     type: "Talk"
     event: "APS Joint Fall Meeting (Texas Sections), Rice University"
@@ -8,7 +19,7 @@ items:
     slides:
     poster:
     video:
-    coauthors:
+    coauthors: "Soumya D. Mohanty"
     notes:
 
   - title: "Data-driven Data-fitting: Adaptive Spline Fitting and its Applications"
@@ -20,5 +31,5 @@ items:
     poster: "https://hdl.handle.net/2152/89587"
     slides:
     video:
-    coauthors:
+    coauthors: "Thomas Cruz, Soumya D. Mohanty
     notes:
