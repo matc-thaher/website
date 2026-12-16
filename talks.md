@@ -9,7 +9,7 @@ render_with_liquid: true
 
 # Talks & Presentations
 
-Invited talks, conference presentations, seminars, and posters. Items are grouped by year. Manual entries are the source of truth; automated imports (when enabled) will only add missing items.
+Invited talks, conference presentations, seminars, and posters. Items are grouped by year.
 
 {% assign all_talks = site.data.talks.items %}
 {% if all_talks and all_talks.size > 0 %}
