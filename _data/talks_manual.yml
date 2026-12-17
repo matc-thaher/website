@@ -1,4 +1,15 @@
 items:
+  - title: "Soliton Formation and an Extended Core-Halo Mass Relation (CHMR): Implications for Dwarf Galaxy Evolution in Fuzzy Dark Matter"
+    type: "Poster"
+    event: "APS Global Physics Summit 2027"
+    location: "Atlanta, GA, USA, and online"
+    date: "2027-04-12"
+    url: "https://summit.aps.org/"
+    slides:
+    poster:
+    video:
+    coauthors:
+    notes: "On-demand poster"
   - title: "Halo Formation and an Extended Core-Halo Mass Relation in Fuzzy Dark Matter Haloes"
     type: "Talk"
     event: "Astronomical Society of New York (ASNY) Fall Meeting, Union College"
